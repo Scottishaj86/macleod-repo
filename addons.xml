@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addons>
+  <addon id="script.macleod.wizard" name="MacLeod Wizard" version="0.1.0" provider-name="MacLeod Media">
+    <requires>
+      <import addon="xbmc.python" version="3.0.0" />
+    </requires>
+    <extension point="xbmc.python.script" library="default.py">
+      <provides>executable</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">MacLeod Media family setup assistant</summary>
+      <description lang="en_GB">Local setup and backup launcher. No remote downloads or automatic changes.</description>
+      <platform>all</platform>
+      <license>MIT</license>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+</addons>
